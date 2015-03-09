@@ -1,7 +1,9 @@
-# **__**స్కీజొఫ్రేనీయా
-**##  ## “If you think this Universe is bad, you should see some of the others.”**
+# స్కీజొఫ్రేనీయా
 
-**## ## As for me, you must know that I shouldn't have precisely chosen madness if there had been any choice.**
+
+ ## “If you think this Universe is bad, you should see some of the others.”
+
+## As for me, you must know that I shouldn't have precisely chosen madness if there had been any choice.
 
 ## స్కీజొఫ్రేనీయా ఒక మానసిక వ్యాది. 
 ## అసాధారణమైన సాంఘిక ప్రవర్తన, వాస్తవాన్ని మరచుట ఈ వ్యాధి లక్షణాలు. ఊహా నమ్మకాలూ , మాటలు వినిపించుట, స్థిరమైన ఆలోచన లేకుందుట, సంఘం లో  కలవలెకపొవుత, స్తబ్దత మరియు భావాలు వ్యక్తం చేయలేకపోవుతా ఈ వ్యాధి లక్షణాలు.వ్యక్తిత్వ గమనిక మరియు ఆతని అనుభవాల మీద డైయగ్నోసిస్ ఆధారపడి ఉంటుంది.
