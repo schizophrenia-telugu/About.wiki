@@ -1,7 +1,7 @@
 # స్కీజొఫ్రేనీయా
 
 
- ## “If you think this Universe is bad, you should see some of the others.”
+##   “If you think this Universe is bad, you should see some of the others.”
 
 ## As for me, you must know that I shouldn't have precisely chosen madness if there had been any choice.
 
